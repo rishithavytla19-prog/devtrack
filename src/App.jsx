@@ -456,7 +456,7 @@ const addTask = () => {
   <>
     <header>
       <div>
-        <h2>Study Timer ⏱️</h2>
+        <h2>Study Timer ⏱️ Focus Mode</h2>
         <p>Focus on your work and track your study sessions.</p>
       </div>
     </header>
