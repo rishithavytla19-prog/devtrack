@@ -292,7 +292,7 @@ const addTask = () => {
             <header>
               <div>
                 <h2>DSA Tracker 💻</h2>
-                <p>Track the coding problems you have solved.</p>
+                <p>Track the coding problems,topics, and progress. </p>
               </div>
 
               <div className="dsa-count">
